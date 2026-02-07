@@ -51,4 +51,4 @@ group :development, :test do
   gem "dotenv-rails", groups: [ :development, :test ]
 end
 
-gem "aws-sdk-bedrockruntime", "~> 1.68"
+gem "aws-sdk-bedrockruntime", "~> 1.73"
